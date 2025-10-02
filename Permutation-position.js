@@ -24,3 +24,7 @@ result: 28
 
 
 // Solution
+
+function permutationPosition(perm) {
+  return perm.split('').reduce((p, c) => 26*p + (c.charCodeAt(0) - 97), 0) + 1;
+}
