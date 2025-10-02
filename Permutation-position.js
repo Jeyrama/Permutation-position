@@ -30,3 +30,11 @@ function permutationPosition(perm) {
 }
 
 // or
+
+function permutationPosition(s) {
+  let m = 1, p = 0;
+  for (let c of s.split("").reverse()) {
+    m += 26 ** p++ * (c.charCodeAt() - 97);
+  }
+  return m;
+}
